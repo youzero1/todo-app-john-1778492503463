@@ -1,0 +1,125 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  transition: opacity var(--transition), box-shadow var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.item:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.item.completed {
+  opacity: 0.55;
+}
+
+.priorityBar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 4px 0 0 4px;
+}
+
+.priority_low {
+  background: var(--color-priority-low);
+}
+.priority_medium {
+  background: var(--color-priority-medium);
+}
+.priority_high {
+  background: var(--color-priority-high);
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), border-color var(--transition);
+  color: #fff;
+  margin-left: 6px;
+}
+
+.checkbox:hover {
+  border-color: var(--color-accent);
+}
+
+.checkbox.checked {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.text {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  line-height: 1.4;
+  word-break: break-word;
+  transition: text-decoration var(--transition);
+}
+
+.completed .text {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.editInput {
+  flex: 1;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  padding: 5px 10px;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.actionBtn {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), color var(--transition);
+  color: var(--color-text-muted);
+}
+
+.editBtn:hover {
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--color-accent-hover);
+}
+
+.deleteBtn:hover {
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--color-danger);
+}
+
+.saveBtn:hover {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--color-success);
+}
+
+.cancelBtn:hover {
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--color-danger);
+}
